@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <title>Página de Teste de Acessibilidade</title>
+  </head>
+  <body>
+    <h1>Bem-vindo ao teste de acessibilidade</h1>
+
+    Erro: Imagem sem atributo ALT
+    <div class="banner">
+      <img src="banner.jpg" />
+    </div>
+
+    <!-- Imagem com descrição acessível -->
+    <div class="banner">
+      <img src="banner.jpg" alt="Banner principal do site" />
+    </div>
+
+    <!-- Erro: Link vazio sem texto explicativo -->
+    <p>Siga-nos nas redes sociais: <a href="https://twitter.com/teste"></a></p>
+
+    <!-- Erro: Campo de formulário sem rótulo (label) associado e sem aria-label -->
+    <form action="/login" method="POST">
+      <input type="text" name="username" id="username-field" />
+      <input type="password" name="password" id="password-field" />
+
+      <!-- Erro: Botão sem texto ou aria-label -->
+      <button type="submit" id="submit-btn"></button>
+    </form>
+
+    <!-- Erro: ID duplicado -->
+    <div id="duplicate-id">Div 1</div>
+    <div id="duplicate-id">Div 2</div>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Página de Teste Acessível</title>
+</head>
+<body>
+  <header>
+    <h1>Exemplo de Página Acessível (Sem Erros WCAG)</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Sobre o projeto</h2>
+      <p>Esta página foi desenvolvida seguindo as diretrizes de acessibilidade WCAG 2.1.</p>
+      
+      <!-- Imagem com texto alternativo descritivo -->
+      <img src="logo.png" alt="Logotipo do AcessFlow nas cores preta e amarela" width="200">
+    </section>
+
+    <section>
+      <h2>Ações e Formulário</h2>
+      <form action="#" method="post">
+        <!-- Input com label devidamente associado via atributo "for" -->
+        <label for="nome-usuario">Nome de Usuário:</label>
+        <input type="text" id="nome-usuario" name="usuario" required>
+
+        <!-- Botão com conteúdo textual claro -->
+        <button type="submit">Enviar Dados</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Recursos Adicionais</h2>
+      <!-- Link com texto âncora descritivo -->
+      <p>Para mais informações, <a href="https://example.com">visite a página oficial do projeto</a>.</p>
+
+      <!-- Iframe com título descritivo de acessibilidade -->
+      <iframe src="https://example.com/embed" title="Mapa de localização do evento" width="300" height="200"></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 AcessFlow. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
